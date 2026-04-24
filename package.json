@@ -1,0 +1,13 @@
+{
+  "scripts": {
+    "build:agentation-overlay": "esbuild scripts/agentation-overlay.tsx --bundle --format=iife --platform=browser --outfile=web/agentation-overlay.js",
+    "build:web": "flutter build web --release",
+    "deploy:vercel": "flutter build web --release && npx vercel --prod --yes"
+  },
+  "devDependencies": {
+    "agentation": "^3.0.2",
+    "esbuild": "^0.28.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  }
+}
